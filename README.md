@@ -119,12 +119,12 @@ TRUGS graphs are put to four kinds of use, which the project calls the four type
 | [TRUGS-STORE](https://github.com/TRUGS-LLC/TRUGS-STORE) | Storage back ends for TRUG graphs. trugs-tools and trugs-web are built on it. | trugs-store 2.2.0 on PyPI |
 | [TRUGS-WEB](https://github.com/TRUGS-LLC/TRUGS-WEB) | Describe: builds a TRUGS graph from web sources or local folders, and queries it. | [trugs-web 2.1.0](https://pypi.org/project/trugs-web/) on PyPI |
 | [TRUGS-AGENT](https://github.com/TRUGS-LLC/TRUGS-AGENT) | The onboarding kit for AI agents that will read and write TRUGS. | trugs-agent 2.0.0 on PyPI |
-| [TRUGS-RUNNER](https://github.com/TRUGS-LLC/TRUGS-RUNNER) | Govern: the runner, which records and checks a piece of work against a graph that is fixed before the work starts. | trugs-runner 0.1.1 on PyPI, released in November 2026 |
+| [TRUGS-RUNNER](https://github.com/TRUGS-LLC/TRUGS-RUNNER) | Govern: the runner, which records and checks a piece of work against a graph that is fixed before the work starts. | trugs-runner 0.1.2 on PyPI, released in November 2026 |
 | [TRUGS-ACCOUNTING-CALCULATOR](https://github.com/TRUGS-LLC/TRUGS-ACCOUNTING-CALCULATOR) | Compute: an accounting calculator in which every calculation is a TRUGS graph. | Repository version 0.2.0 |
 | [TRUGS-VIEWER](https://github.com/TRUGS-LLC/TRUGS-VIEWER) | A viewer that shows a TRUG file in the browser. You can try the [live demonstration](https://trugs-llc.github.io/TRUGS-VIEWER/). | Repository version 0.1.0; a working demonstration, not in active development |
 | [TRUGS-SITE](https://github.com/TRUGS-LLC/TRUGS-SITE) | The source of the specification's website, [trugs.ai](https://trugs.ai/). | Live |
 
-Two further Instruct components, TRUGS-TRL and TRUGS-LAW, are planned, with no date. [COMPATIBILITY.md](COMPATIBILITY.md) lists component versions, minimum Python versions and package requirements.
+[COMPATIBILITY.md](COMPATIBILITY.md) lists component versions, minimum Python versions and package requirements.
 
 ## Status and what may change
 
